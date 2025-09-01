@@ -13,10 +13,10 @@
             text-align: center;
         }
         .mainDiv {
-            margin-left: 28.5%;
+            margin-left: 30%;
  
             width: 800px;
-            height: 1000px;
+            height: 1250px;
             border: 5px solid black;
         }
         .blueDiv {
@@ -115,17 +115,48 @@
                      echo "<p class='leftP'>GitLab: " . "$nationality </p>";
                         echo "</div>";
         echo "</div>";
-        echo "<p> Video Game Degenerate f </p>";
+        $description = "Video Game Player Degenerate finding renewed purpose in life, in particular the adventures the world of IT has in store. Some experience in HTML/CSS and php, C#, C++, Dart and Flutter. Determined to pursue improvement in order to participate in some way in developing entertainment medias as I enjoyed them myself";
+        echo "<p> $description </p>";
 
            echo "<h3 style='margin-left: 7%;'>Education</h3>";
          echo "<hr>";
-         echo "<div class='divDivide'>";
          
-         echo "<p><strong>2016-2020</strong></p>";
-
+          echo "<div class='divDivide'>";
+          $educationPrimaryAcadYear = "2011-2016";
+          $educationPrimary = "Inamotan Elementary School";
+         echo "<p><strong>$educationPrimaryAcadYear</strong></p>";
          echo "<div class='blockDiv3'>
+         
+         <p><strong>Elementary Diploma</strong></p>
+          <p>  </p>
+          <br>
+         
+         </div>
+         </div>
+         ";   
+
+         echo "<div class='divDivide'>";
+          $educationSecondaryJuniorAcadYear = "2016-2020";
+         echo "<p><strong>$educationSecondaryJuniorAcadYear</strong></p>";
+        $educationSecondaryJunior = "Camillus College of Manaoag Pangasinan";
+         echo "<div class='blockDiv3'>
+         
          <p><strong>High School Diploma</strong></p>
-          <p>Saint Camillus College of Manaoag Pangasinan </p>
+          <p> $educationSecondaryJunior </p>
+          <br>
+         
+         </div>
+         </div>
+         ";   
+
+          echo "<div class='divDivide'>";
+          $educationSecondarySeniorAcadYear = "2020-2022";
+         echo "<p><strong>$educationSecondarySeniorAcadYear</strong></p>";
+         $educationSecondarySenior = "Camillus College of Manaoag Pangasinan";
+         echo "<div class='blockDiv3'>
+         
+         <p><strong>Senior High School Diploma</strong></p>
+          <p> $educationSecondaryJunior </p>
           <br>
          
          </div>
@@ -133,16 +164,18 @@
          ";   
 
             echo "<div class='divDivide'>";
-         
-         echo "<p><strong>2022-present</strong></p>";
-
+           $educationTertiaryAcadYear = "2022-present";
+         echo "<p><strong>$educationTertiaryAcadYear</strong></p>";
+   $educationTertiary = "Pangasinan State University Urdaneta Campus";
+      $major = "Mobile and Web Development";
          echo "<div class='blockDiv4'>
          <p><strong>Bachelor of Science in Information Technology </strong></p>
-          <p>Saint Camillus College of Manaoag Pangasinan </p>
+          <p>$educationTertiary</p>
          <br>
           <p>Major</p>
+       
             <ul>
-            <li>Mobile and Web Development</li>
+            <li>$major</li>
             </ul>
          </div>
          </div>
@@ -152,23 +185,21 @@
        echo "<hr>";  
            echo "<div class='divDivide'>";
 
-        
-         
          echo "<p><strong>Present</strong></p>";
             echo "<div class='blockDiv5'>";
             echo "<h3>N/A</h3>";
             echo "</div>";
    echo "</div>";
-       
-       
-          
+    
        echo "<h3 style='margin-left: 7%;'>Skills</h3>";
          echo "<hr>";  
-
+          $skills = ["Html","PHP","Dart","Flutter","C#","C++"];
           echo "<ul class='ul2'>
-            <li>Html</li>
-             <li>php</li>
-              <li>Flutter</li>
+            <li>$skills[0]</li>
+             <li>$skills[1]</li>
+              <li>$skills[2]</li>
+               <li>$skills[3]</li>
+                <li>$skills[4]</li>
           </ul>";
 
          echo "</div>";
