@@ -1,3 +1,19 @@
+<?php
+session_start();
+if (empty($_SESSION)){
+	header("Location: login.php");
+}
+
+ if(isset($_POST['log-out']))
+        {
+            session_destroy();
+            header('location: login.php');
+
+        }
+
+
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -110,7 +126,15 @@ if(isset($_POST['Search']))
                            
                  }
         }
+        
 ?>
+
     </table>
+    <br>
+    <div style="margin-left:25%; margin-right:25%;">
+<form method="post">
+<input type = "submit" name="log-out" value="log-out">
+</form>
+</div>
 </body>
 </html>

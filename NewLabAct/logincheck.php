@@ -5,7 +5,7 @@ $email = $_POST['email'];
 $pwd = $_POST['password'];
 $password = "password";
 $type = $_POST['type'];
-$sql = "SELECT * from users  where email='$email' and $password =MD5('$pwd') and user_type = '$type'";
+$sql = "SELECT * from users  where email='$email' and $password = $pwd and user_type = '$type'";
 $result = mysqli_query($conn, $sql);
 
 if(mysqli_num_rows($result) > 0) {
