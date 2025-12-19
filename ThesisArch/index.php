@@ -21,10 +21,6 @@ if(isset($_POST['logout']))
 
 <h2>Student Dashboard</h2>
 
-<a href="search.php">Search Approved Theses</a>
-<hr>
-
-<!-- UPLOAD THESIS -->
 <h3>Submit Thesis</h3>
 <form method="POST" action="submit.php" enctype="multipart/form-data">
     Title: <input type="text" name="title" required><br><br>
@@ -39,7 +35,6 @@ if(isset($_POST['logout']))
 
 <hr>
 
-<!-- TRACK STATUS -->
 <h3>My Submissions</h3>
 <?php
 $user_id = $_SESSION['user_id'];
@@ -53,19 +48,6 @@ while ($row = mysqli_fetch_assoc($result)) {
 
 <hr>
 
-<!-- VIEW APPROVED THESES -->
-<h3>Approved Theses</h3>
-<?php
-$sql = "SELECT title, year FROM thesis WHERE status='approved'";
-$result = mysqli_query($conn, $sql );
-while ($row = mysqli_fetch_assoc($result)) {
-    echo "<p>{$row['title']} ({$row['year']})</p>";
-}
-?>
-
-<hr>
-
-<!-- PROFILE & SIGNATURE -->
 <h3>Upload Profile Picture & Signature</h3>
 <form method="POST" action="uploadprofile.php" enctype="multipart/form-data">
     Profile Picture: <input type="file" name="profile_pic" accept="image/*"><br><br>

@@ -16,6 +16,7 @@ if(isset($_POST['logout']))
 <!DOCTYPE html>
 <html>
 <head>
+
     <script src = "jquery.min.js"></script>
  <script>
 $(document).ready(function(){
@@ -44,13 +45,11 @@ $(document).ready(function(){
 
 });
 </script>
-</script>
 </head>
 <body>
 
 <h2>Faculty Dashboard</h2>
 
-<h3>Search Approved Theses</h3>
 
 <hr>
 <h3>Live Search Theses</h3>
@@ -89,16 +88,15 @@ while ($row = mysqli_fetch_assoc($result)) {
 
 <hr>
 
-
 <h3>Upload Profile Picture & Signature</h3>
 <form method="POST" action="uploadprofile.php" enctype="multipart/form-data">
     Profile Picture: <input type="file" name="profilepic"><br><br>
     Signature: <input type="file" name="signature"><br><br>
     <button type="submit">Upload</button>
 </form>
+
 <form method="POST" action="index.php">
     <input type="submit" value="logout"name="logout">
-
 </form>
 </body>
 </html>
