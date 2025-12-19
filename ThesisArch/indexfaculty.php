@@ -76,7 +76,7 @@ while ($row = mysqli_fetch_assoc($result)) {
     echo "
     <p>
         <strong>{$row['title']}</strong> by {$row['first_name']} {$row['last_name']}
-        <form method='POST' action='review_thesis.php'>
+        <form method='POST' action='review.php'>
             <input type='hidden' name='thesis_id' value='{$row['thesis_id']}'>
             <textarea name='comments' placeholder='Comments'></textarea><br>
             <button name='decision' value='approved'>Approve</button>
